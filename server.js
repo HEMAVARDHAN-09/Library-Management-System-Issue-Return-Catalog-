@@ -1,5 +1,5 @@
 const express = require('express');
-const products = require('./node_modules/product');
+const products = require('./data/products');
 const app = express();
 const port = process.env.PORT || 3000;
 

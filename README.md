@@ -77,12 +77,14 @@ curl http://localhost:3000/profile
 ```text
 .
 ├── server.js       # Express application and route definitions
+├── data/
+│   └── products.js  # Product catalog data
 ├── package.json     # Project metadata, scripts, and dependencies
 ├── package-lock.json
 └── README.md
 ```
 
-The catalog is currently loaded from `node_modules/product.js` by `server.js`.
+The catalog is stored in `data/products.js` so it is included in source control and available after a fresh clone.
 
 ## Available Scripts
 
@@ -93,7 +95,6 @@ The catalog is currently loaded from `node_modules/product.js` by `server.js`.
 
 ## Future Improvements
 
-- Move catalog data into a dedicated application data module
 - Add library issue and return operations
 - Add request validation and consistent error responses
 - Add automated tests
