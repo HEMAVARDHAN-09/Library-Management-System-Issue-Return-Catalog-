@@ -43,13 +43,14 @@ A lightweight REST API built with Node.js and Express for serving a product cata
 	npm start
 	```
 
-The API runs at `http://localhost:3000`.
+The API runs at `http://localhost:3000` by default. Set the `PORT` environment variable to use another port.
 
 ## API Endpoints
 
 | Method | Endpoint | Description |
 | --- | --- | --- |
 | `GET` | `/` | Returns a server welcome message |
+| `GET` | `/health` | Returns the service health status |
 | `GET` | `/products` | Returns the available product catalog as JSON |
 | `GET` | `/profile` | Returns the configured profile as JSON |
 
@@ -57,6 +58,7 @@ The API runs at `http://localhost:3000`.
 
 ```bash
 curl http://localhost:3000/
+curl http://localhost:3000/health
 curl http://localhost:3000/products
 curl http://localhost:3000/profile
 ```
